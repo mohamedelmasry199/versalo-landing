@@ -25,6 +25,7 @@ Static, single file, no build step, no dependencies, no third-party requests.
   - on success the page runs `window.dataLayer.push({event: "generate_lead", plan: "starter"})` exactly once.
 - `<title>`, meta description, `og:title`, `og:description`, `og:image`, `og:type`, `og:url`, Twitter card tags, and a `<link rel="canonical">`.
 - Layout holds at 390 px with no horizontal scrolling.
+  
 
 ## Run it locally
 
